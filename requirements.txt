@@ -1,0 +1,12 @@
+cvxpy
+numpy
+scikit-learn
+matplotlib
+scipy
+mosek==11.0.11
+psutil
+levenshtein
+click
+biopython
+tqdm
+mplcursors
